@@ -1,5 +1,5 @@
 
 {
-  "version": "V3",
-  "firmware_url": "https://raw.githubusercontent.com/refanrustoniputra-mats/ESP32_OTA/main/firmware/V3.bin"
+  "version": "V1",
+  "firmware_url": "https://raw.githubusercontent.com/refanrustoniputra-mats/ESP32_OTA/main/firmware/V1.bin"
 }
